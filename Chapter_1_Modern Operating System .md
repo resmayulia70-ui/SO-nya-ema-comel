@@ -54,3 +54,30 @@ Proses pengembangan software biasanya mengikuti model Software Development Life 
 4.Efisien dalam penggunaan sumber daya
 5.Mudah dirawat dan dikembangkan
 
+### 1.9 Manfaat Software
+
+1.Membantu otomatisasi pekerjaan
+2.Mempercepat pemrosesan data
+3.Mendukung komunikasi dan kolaborasi
+4.Meningkatkan produktivitas
+5.Mempermudah akses informasi
+
+### 1.10 Contoh Software
+
+1.System software: Windows, Linux
+2.Application software: Microsoft Office, CorelDraw, Google Chrome
+3.Programming software: Visual Studio Code, Eclipse, PyCharm
+
+### 1.11 Kelebihan Software
+
+1.Fleksibel dan dapat disesuaikan dengan kebutuhan pengguna
+2.Memungkinkan otomatisasi tugas manual
+3.Dapat diperbarui atau ditingkatkan fungsinya
+4.Meningkatkan kecepatan dan ketepatan kerja
+
+### 1.12 Kekurangan Software
+
+1.Rentan terhadap bug atau kesalahan sistem
+2.Membutuhkan pemeliharaan berkala
+3.Memerlukan perangkat keras yang sesuai
+4.Dapat disalahgunakan jika tidak dilindungi dengan baik (misalnya malware)
